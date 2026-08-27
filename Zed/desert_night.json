@@ -394,6 +394,11 @@
             "font_style": null,
             "font_weight": null
           },
+          "variable.parameter": {
+            "color": "#B5E8FFFF",
+            "font_style": null,
+            "font_weight": null
+          },
           "variable.special": {
             "color": "#D973CBFF",
             "font_style": null,
