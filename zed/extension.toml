@@ -1,0 +1,7 @@
+id = "desert-night"
+name = "Desert Night"
+version = "0.1.0"
+schema_version = 1
+authors = ["Péter Kardos"]
+description = "A dark theme with a blue tint and sand-colored accents. It's meant to be both visually appealing and readable in the code editor."
+repository = "https://github.com/petiaccja/desert_night_theme"
